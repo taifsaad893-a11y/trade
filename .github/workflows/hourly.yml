@@ -18,6 +18,7 @@ concurrency:
 
 jobs:
   run:
+    if: false # Bot intentionally paused; OKX repo remains active.
     runs-on: ubuntu-latest
     timeout-minutes: 20
 
